@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+logs_before/
+all_logs.txt
+test_*.txt
+report.md
